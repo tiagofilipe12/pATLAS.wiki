@@ -4,7 +4,7 @@ The visualization that we have available in the [pATLAS website](www.patlas.site
 
 ### Setting devel session
 
-In order to do so, there exists a variable in [pATLASglobal.js](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/db_manager/db_app/static/js/pATLASGlobals.js) file called `devel` which is by default set to `false`, meaning that developer session won't be enable for production, but it can actively be changed in this file in order to allow to read the json file outputted by [MASHix.py](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/MASHix.py) into a `results` folder, called `import_to_vivagraph.json` into the pATLAS matrix.
+In order to do so, there exists a variable in [pATLASglobal.js](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/db_manager/db_app/static/js/pATLASGlobals.js) file called `devel` which is by default set to `false`, meaning that developer session won't be enable for production, but it can actively be changed (to `true`) in this file in order to allow to read the json file outputted by [MASHix.py](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/MASHix.py) into a `results` folder, called `import_to_vivagraph.json` into the pATLAS matrix.
 
 
 ### Updating the view
@@ -19,3 +19,4 @@ After these iterations of the force-directed graph, developers can play around w
 
 ### Saving the final result
 There is still one missing piece in order to be able to serve this final visualization to the end-user - save the current visualization into a file. In this file the position of all nodes will be saved, avoiding the need to pre-compute the graph each time the page is loaded for the user (this greatly increases the loading speed of the page and allows users to have a pre-arranged default graph).
+To save the current visualization press (while in devel session) `Shift` + `Ctrl` + `Space`. This will take a while but it will write a file named `filtered.json`, which may them be served similarly to `import_to_vivagraph.json` but in a different view - `/fullDS` (available [here](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/db_manager/db_app/views.py)). Then, **don't forget** to set `devel` to `false` in order to render the precompoted session to the end-user (ready for production mode).
