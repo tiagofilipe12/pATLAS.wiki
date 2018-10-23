@@ -1,3 +1,3 @@
-# Table of contents
+### Table of contents
 * [Home](https://github.com/tiagofilipe12/pATLAS/wiki)
 * [Devel Session](https://github.com/tiagofilipe12/pATLAS/wiki/Devel-Session)
