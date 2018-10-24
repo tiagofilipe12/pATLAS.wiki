@@ -5,4 +5,4 @@
 * [Models](https://github.com/tiagofilipe12/pATLAS/wiki/Models)
 * [Views]()
 * [Resources]()
-* [cron_delete]()
+* [cron_delete](https://github.com/tiagofilipe12/pATLAS/wiki/cron_delete)
