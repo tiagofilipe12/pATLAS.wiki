@@ -3,6 +3,8 @@
 * [Scripts](https://github.com/tiagofilipe12/pATLAS/wiki/Scripts)
 * [Devel Session](https://github.com/tiagofilipe12/pATLAS/wiki/Devel-Session)
 * [Models](https://github.com/tiagofilipe12/pATLAS/wiki/Models)
-* [Views]()
+* Views
+    * [Static views]()
+    * [Dynamic views]()
 * [Resources]()
 * [cron_delete](https://github.com/tiagofilipe12/pATLAS/wiki/cron_delete)

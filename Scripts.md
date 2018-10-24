@@ -1,4 +1,4 @@
-## Brief description of the scripts
+# Brief description of the scripts
 
 pATLAS repo contains several python scripts that are used to compute the 
 matrix using mash and fetch the taxonomic annotation for each sequence. There
@@ -9,7 +9,7 @@ Other scripts are legacy and are no longer used for deploying the website but
 are still maintained if for some reason they are required for example for debug 
 purposes.
 
-### MASHix.py
+## MASHix.py
 
 This is the main script, used to generate the pATLAS matrix of pairwise 
 distances. It collects the fastas given as input, merge them into a concatenated
@@ -45,7 +45,7 @@ database so that the service can be easily launched elsewhere using
 NCBI refseq database with the description of the reason by which they were 
 removed.
 
-### utils/taxa_fetch.py
+## utils/taxa_fetch.py
 
 This script can work in standalone using argparse or as a module as it is by 
 default executed inside `MASHix.py`. It crawls the NCBI taxonomy given a list of
@@ -57,20 +57,20 @@ this view needs to be updated as well. To do so, just copy the new
 This is then used to populate the dropdowns available in pATLAS for taxonomic 
 classifications.
 
-##### weirdos (-w parameter)
+#### weirdos (-w parameter)
 
 This parameter is used to remove entries from the queries that may refer to 
 some conflicting species, in which a bacteria has the same exact scientific 
 name as other living being may have from a different kindgom.
 
-### utils/crowd_curation.py
+## utils/crowd_curation.py
 
 This script is imported by `MASHix.py` and is used as a blacklist of accession 
 numbers that should not be added to the database, because they aren't plasmids.
 It is a simple dictionary which stores as keys the accession numbers of the
 blacklisted entries and as values the reason by which they should be excluded.
 
-### abricate2db.py
+## abricate2db.py
 
 This script is basically responsible for outputting the results of a given .tsv
 file from [abricate](https://github.com/tseemann/abricate) to the desired database.
@@ -85,3 +85,8 @@ file from [abricate](https://github.com/tseemann/abricate) to the desired databa
     * metal - used for the "bacmet" database and will output to the model 
     `MetalDatabase`. Note that this is the only database that uses a protein 
     query and therefore abricate is expected to last longer.
+
+Other outputs:
+- `resistance.json`, `plasmidfinder.json`, `virulence.json`: This files will
+be used to populate dropdowns for resfinder, card, plasmidfinder and vfdb. They
+are served in different views as documented [here](https://github.com/tiagofilipe12/pATLAS/wiki/Static_views).

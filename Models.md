@@ -1,4 +1,4 @@
-## Models
+# Models
 
 Models allow to interact with the database. Each modal interacts with a given 
 database table.
@@ -13,7 +13,7 @@ In pATLAS database there are 8 tables:
 - [fasta_database](#fasta_database)
 - [metal_database](#metal_database)
     
-### plasmid
+## plasmid
 
 This is the main table that stores all sequence metadata. 
 
@@ -52,7 +52,7 @@ fetch several data.
      (mash distance) and `percentage_hashes` (a representation of the shared
      sequence between the two plasmids) are stored for each pairwise comparison.
      
-### card
+## card
 
 Although the name suggests that this database table stores card annotations, 
 in fact it stores all database entries for antibiotic resistance databases per
@@ -92,7 +92,7 @@ fetch several data.
    - `coverage`: `100.0` (the coverage of the annotated sequence in the plasmid reported by blast results)
    - `gene`: `arr-2` (the actual name of the gene)
    
-### positive
+## positive
 
 This database table stores the annotations for [vfdb](http://www.mgc.ac.cn/VFs/) 
 made with [abricate](https://github.com/tseemann/abricate).
@@ -106,7 +106,7 @@ fetch several data.
 This uses a similar structure to the one used in [card](#card). However, in this
 case the `aro_accession` entry will be an array of `false`.
 
-### database
+## database
 
 This database table stores the annotations for [plasmidfinder](https://bitbucket.org/genomicepidemiology/plasmidfinder) 
 latest database.
@@ -120,7 +120,7 @@ fetch several data.
 This uses a similar structure to the one used in [card](#card). However, in this
 case the `aro_accession` entry will be an array of `false`.
 
-### sequence_db
+## sequence_db
 
 This table stores all the sequences used to construct pATLAS, allowing users
 to download sequences from the application without the need to use `efetch` 
@@ -133,7 +133,7 @@ This table uses the following structure of two columns:
 - `plasmid_id`: which is the accession number.
 - `sequence_entry`: which is the string with the full plasmid sequence.
 
-### url_database
+## url_database
 
 In this table pATLAS can store results for a given json sent to the database.
 The usage of such api is documented in the [gitbook](https://patlas.gitbook.io/docs/api/requests_api).
@@ -157,7 +157,7 @@ this will just return the url so that the second user sending the request
 can see its desired results without changing the database entry (which could 
 lead to odd behaviors).
 
-### fasta_database
+## fasta_database
 
 In this table pATLAS can temporarily store a list of accession numbers that a 
 given user query for download sequences. This is used to prepare the download
@@ -174,6 +174,6 @@ accession numbers.
 [cron_delete.py](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/db_manager/cron_delete.py)
 will delete every entry older than 15 minutes.
 
-### metal_database
+## metal_database
 
 _under construction ..._

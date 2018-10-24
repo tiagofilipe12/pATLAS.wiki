@@ -1,4 +1,4 @@
-## Brief explanation
+# Brief explanation
 
 The visualization that we have available in the 
 [pATLAS website](www.patlas.site) constitutes a pre-computed matrix using the 
@@ -8,7 +8,7 @@ what we do is to make a developer session locally (in our pc) so that we can
 then export a final json file that can be loaded by the application when in 
 production.
 
-### Setting devel session
+## Setting devel session
 
 In order to do so, there exists a variable in 
 [pATLASglobal.js](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/db_manager/db_app/static/js/pATLASGlobals.js) 
@@ -20,7 +20,7 @@ into a `results` folder, called `import_to_vivagraph.json` into the pATLAS
 matrix.
 
 
-### Updating the view
+## Updating the view
 In order to import a new `import_to_vivagraph.json` make sure to replace the 
 current one in the folder with the 
 [json](https://github.com/tiagofilipe12/pATLAS/tree/master/patlas/db_manager/db_app/static/json) 
@@ -32,7 +32,7 @@ is set to `true` the `init` function in
 will fetch the json and construct the force-directed graph and pre-compute 500 
 iterations. 
 
-### Editing the final graph
+## Editing the final graph
 After these iterations of the force-directed graph, developers can play around 
 with the graph in two distinct ways:
 
@@ -46,7 +46,7 @@ nodes at a time to a desired location. Once the result is satisfactory, you can
 release `Shift` and `x` keys.
 3. Drag single nodes using the default vivagraph drag functionalities.
 
-### Saving the final result
+## Saving the final result
 There is still one missing piece in order to be able to serve this final 
 visualization to the end-user - save the current visualization into a file. 
 In this file the position of all nodes will be saved, avoiding the need to 
