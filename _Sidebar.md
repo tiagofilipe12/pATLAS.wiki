@@ -2,6 +2,6 @@
 * [Home](https://github.com/tiagofilipe12/pATLAS/wiki)
 * [Scripts](https://github.com/tiagofilipe12/pATLAS/wiki/Scripts)
 * [Devel Session](https://github.com/tiagofilipe12/pATLAS/wiki/Devel-Session)
-* [Models]()
+* [Models](https://github.com/tiagofilipe12/pATLAS/wiki/Models)
 * [Views]()
 * [Resources]()
