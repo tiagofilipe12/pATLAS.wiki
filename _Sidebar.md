@@ -10,5 +10,5 @@
     * [Resources]()
     * [cron_delete](https://github.com/tiagofilipe12/pATLAS/wiki/cron_delete)
 * Frontend
-    * [Dependencies management](https://github.com/tiagofilipe12/pATLAS/wiki/Dep-management)
+    * [Dependencies management](https://github.com/tiagofilipe12/pATLAS/wiki/Dep_management)
     * [Devel Session](https://github.com/tiagofilipe12/pATLAS/wiki/Devel-Session)
