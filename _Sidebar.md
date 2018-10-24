@@ -5,6 +5,7 @@
 * [Models](https://github.com/tiagofilipe12/pATLAS/wiki/Models)
 * Views
     * [Static views](https://github.com/tiagofilipe12/pATLAS/wiki/Static_views)
-    * [Dynamic views]()
+    * [Dynamic views](https://github.com/tiagofilipe12/pATLAS/wiki/Dynamic_views)
 * [Resources]()
 * [cron_delete](https://github.com/tiagofilipe12/pATLAS/wiki/cron_delete)
+* [Frontend dependencies management]()

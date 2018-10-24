@@ -12,6 +12,8 @@ In pATLAS database there are 8 tables:
 - [url_database](#url_database)
 - [fasta_database](#fasta_database)
 - [metal_database](#metal_database)
+
+All models are described [here](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/db_manager/db_app/models.py).
     
 ## plasmid
 
@@ -51,6 +53,8 @@ fetch several data.
      array will be a dictionary in which the `accession`, `size`, `distance` 
      (mash distance) and `percentage_hashes` (a representation of the shared
      sequence between the two plasmids) are stored for each pairwise comparison.
+     
+**Corresponding model class:** `Plasmid`
      
 ## card
 
@@ -92,6 +96,8 @@ fetch several data.
    - `coverage`: `100.0` (the coverage of the annotated sequence in the plasmid reported by blast results)
    - `gene`: `arr-2` (the actual name of the gene)
    
+**Corresponding model class:** `Card`
+
 ## positive
 
 This database table stores the annotations for [vfdb](http://www.mgc.ac.cn/VFs/) 
@@ -105,6 +111,8 @@ fetch several data.
 
 This uses a similar structure to the one used in [card](#card). However, in this
 case the `aro_accession` entry will be an array of `false`.
+
+**Corresponding model class:** `Positive`
 
 ## database
 
@@ -120,6 +128,8 @@ fetch several data.
 This uses a similar structure to the one used in [card](#card). However, in this
 case the `aro_accession` entry will be an array of `false`.
 
+**Corresponding model class:** `Database`
+
 ## sequence_db
 
 This table stores all the sequences used to construct pATLAS, allowing users
@@ -132,6 +142,8 @@ This table uses the following structure of two columns:
 
 - `plasmid_id`: which is the accession number.
 - `sequence_entry`: which is the string with the full plasmid sequence.
+
+**Corresponding model class:** `SequenceDB`
 
 ## url_database
 
@@ -157,6 +169,8 @@ this will just return the url so that the second user sending the request
 can see its desired results without changing the database entry (which could 
 lead to odd behaviors).
 
+**Corresponding model class:** `UrlDatabase`
+
 ## fasta_database
 
 In this table pATLAS can temporarily store a list of accession numbers that a 
@@ -164,7 +178,7 @@ given user query for download sequences. This is used to prepare the download
 before sending it to the user, thus storing the accession numbers that the 
 user requested the download, then it will prompt a message to the user when
 this is done and then the user will have to confirm the download which will
-trigger the download itselft.
+trigger the download itself.
 
 This table uses the following structure of three columns:
 
@@ -173,6 +187,8 @@ accession numbers.
 `timestamp`: stores the time at which the database entry was added. In this case
 [cron_delete.py](https://github.com/tiagofilipe12/pATLAS/blob/master/patlas/db_manager/cron_delete.py)
 will delete every entry older than 15 minutes.
+
+**Corresponding model class:** `FastaDatabase`
 
 ## metal_database
 
