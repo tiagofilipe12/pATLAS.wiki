@@ -4,7 +4,7 @@
 * [Devel Session](https://github.com/tiagofilipe12/pATLAS/wiki/Devel-Session)
 * [Models](https://github.com/tiagofilipe12/pATLAS/wiki/Models)
 * Views
-    * [Static views]()
+    * [Static views](https://github.com/tiagofilipe12/pATLAS/wiki/Static_views)
     * [Dynamic views]()
 * [Resources]()
 * [cron_delete](https://github.com/tiagofilipe12/pATLAS/wiki/cron_delete)
