@@ -2,6 +2,9 @@
 
 ## Multiple Queries
 
+Every query made in this section is supposed to receive multiple queries at once,
+hence the usage of `POST` to allow for larger requests.
+
 ### /api/getspecies/
 
 Methods:
@@ -68,9 +71,13 @@ This route uses the `GetPlasmidFinder` resource. This resource is used to query 
  Usage in pATLAS: this is used for tables and plots in pATLAS. It uses `listGiFilter` 
  (which stores the currently selected plasmids) as the query for this resource.
 
-### /api/getaccession/
-
 ## Single Queries
+
+Every query in this section is intended to return accession numbers to the frontend
+that may be highlighted or filtered, with the exception of the `GetAccessionHashes`, 
+which is used to filter links rather than nodes.
+
+### /api/getaccession/
 
 Methods:
 - `GET`
