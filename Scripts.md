@@ -82,11 +82,23 @@ file from [abricate](https://github.com/tseemann/abricate) to the desired databa
     the model `Database`.
     * virulence - used for the "vfdb" database and will output to the model
     `Positive`.
-    * metal - used for the "bacmet" database and will output to the model 
-    `MetalDatabase`. Note that this is the only database that uses a protein 
-    query and therefore abricate is expected to last longer.
 
 Other outputs:
 - `resistance.json`, `plasmidfinder.json`, `virulence.json`: This files will
 be used to populate dropdowns for resfinder, card, plasmidfinder and vfdb. They
+are served in different views as documented [here](https://github.com/tiagofilipe12/pATLAS/wiki/Static_views).
+
+## diamond2db.py
+
+Similarly to `abricate2db.py`, this script is responsible for outputting 
+the results from diamond tabular output format into the pATLAS metal resistance
+database table.
+
+* database correspondence with the -db parameter:
+    * metal - used for the "bacmet" database and will output to the model 
+    `MetalDatabase`. Note that this is the only database that uses a protein 
+    query and therefore abricate is expected to last longer.
+    
+Other outputs:
+- `metal.json`: This file will be used to populate dropdowns for bacmet. They
 are served in different views as documented [here](https://github.com/tiagofilipe12/pATLAS/wiki/Static_views).

@@ -192,4 +192,16 @@ will delete every entry older than 15 minutes.
 
 ## metal_database
 
-_under construction ..._
+This database table stores the annotations for [bacmet](http://bacmet.biomedicine.gu.se/) 
+latest database.
+
+This table follow a simple structure of two columns:
+
+- `plasmid_id`: which is the accession number.
+- `json_entry`: which is a json inside that column that the frontend uses to
+fetch several data.
+
+This uses a similar structure to the one used in [card](#card). However, in this
+case the `aro_accession` entry will be an array of `false`.
+
+**Corresponding model class:** `MetalDatabase`

@@ -12,3 +12,4 @@
 * Frontend
     * [Dependencies management](https://github.com/tiagofilipe12/pATLAS/wiki/Dep_management)
     * [Devel Session](https://github.com/tiagofilipe12/pATLAS/wiki/Devel-Session)
+* [Html templates](https://github.com/tiagofilipe12/pATLAS/wiki/templates)
